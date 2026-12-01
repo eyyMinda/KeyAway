@@ -55,6 +55,9 @@ const PUBLIC_CSP = buildCsp({ ads: true });
 const STRICT_CSP = buildCsp({ ads: false });
 
 const nextConfig: NextConfig = {
+  experimental: {
+    agentUpgrade: "security"
+  },
   reactStrictMode: true,
   images: {
     remotePatterns: imageProviders,
