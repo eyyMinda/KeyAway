@@ -61,3 +61,6 @@ migration-report*.json
 graphify-out/cache/
 graphify-out/.graphify_python
 graphify-out/.graphify_root
+
+# local-only ops (evidence, C&D drafts, temp scratch) — never commit
+local/

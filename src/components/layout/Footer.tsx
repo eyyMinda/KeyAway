@@ -240,10 +240,19 @@ export default function Footer({ logoData, socialData, siteBaseUrl }: FooterProp
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-8 flex flex-col items-center justify-between border-t border-[#2a475e] pt-8 sm:flex-row">
-          <p className="text-sm text-[#8f98a0]">
-            © {currentYear} {storeData.title}. All rights reserved.
-          </p>
+        <div className="mt-8 flex flex-col gap-4 items-center justify-between border-t border-[#2a475e] pt-8 sm:flex-row">
+          <div className="max-w-xl text-center sm:text-left">
+            <p className="text-sm text-[#8f98a0]">
+              © {currentYear} {storeTitle}™. All rights reserved.
+            </p>
+            <p className="mt-1 text-xs text-[#8f98a0]">
+              KeyAway™ is a trademark of Mindaugas Straksys. Official site:{" "}
+              <a href="https://www.keyaway.app" className="text-[#66c0f4] hover:text-white hover:underline">
+                keyaway.app
+              </a>
+              . Unauthorized use of the name for a competing giveaway hub is prohibited.
+            </p>
+          </div>
           <div className="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 sm:mt-0 sm:justify-end">
             <Link href="/about" className="text-sm text-[#8f98a0] transition-colors hover:text-white">
               About
@@ -257,6 +266,9 @@ export default function Footer({ logoData, socialData, siteBaseUrl }: FooterProp
             <Link href="/terms" className="text-sm text-[#8f98a0] transition-colors hover:text-white">
               Terms
             </Link>
+            <Link href="/dmca" className="text-sm text-[#8f98a0] transition-colors hover:text-white">
+              Report / impersonation
+            </Link>
             {ADS_ENABLED && (
               <button
                 type="button"
@@ -265,7 +277,9 @@ export default function Footer({ logoData, socialData, siteBaseUrl }: FooterProp
                 Your privacy choices
               </button>
             )}
-            <SponsoredLink placement="footer-link" linkClassName="text-sm text-[#8f98a0] transition-colors hover:text-white">
+            <SponsoredLink
+              placement="footer-link"
+              linkClassName="text-sm text-[#8f98a0] transition-colors hover:text-white">
               Sponsored
             </SponsoredLink>
             <a

@@ -37,7 +37,35 @@ export default function DmcaContent() {
           </section>
 
           <section>
-            <EnumeratedSectionHeading index={2}>How to reach us</EnumeratedSectionHeading>
+            <EnumeratedSectionHeading index={2}>
+              Impersonation &amp; <span className="text-gradient-pro">trademark</span>
+            </EnumeratedSectionHeading>
+            <div className="space-y-3 leading-relaxed">
+              <p>
+                The official {storeTitle} service is only{" "}
+                <a href="https://www.keyaway.app" className="text-[#66d9ff] underline hover:text-white">
+                  keyaway.app
+                </a>
+                . KeyAway™ is a trademark of Mindaugas Straksys, trading as KeyAway. Sites or apps that use the KeyAway
+                name,
+                logo, or phrasing such as &quot;KeyAway team&quot; for a competing giveaway hub are not affiliated with
+                us.
+              </p>
+              <p>
+                To report impersonation or unauthorized use of the mark, email{" "}
+                <a
+                  href={`mailto:${supportEmail}?subject=${encodeURIComponent(`Impersonation / trademark — ${storeTitle}`)}`}
+                  className="text-[#66d9ff] underline hover:text-white">
+                  {supportEmail}
+                </a>{" "}
+                with subject &quot;Impersonation / trademark — {storeTitle}&quot;, and include the impersonating URL(s)
+                and screenshots if you have them.
+              </p>
+            </div>
+          </section>
+
+          <section>
+            <EnumeratedSectionHeading index={3}>How to reach us</EnumeratedSectionHeading>
             <p className="leading-relaxed">
               Email{" "}
               <a href={`mailto:${supportEmail}`} className="text-[#66d9ff] underline hover:text-white">
@@ -52,18 +80,28 @@ export default function DmcaContent() {
           </section>
 
           <section>
-            <EnumeratedSectionHeading index={3}>What we may do</EnumeratedSectionHeading>
+            <EnumeratedSectionHeading index={4}>What we may do</EnumeratedSectionHeading>
             <p className="leading-relaxed">
               After review we may update, hide, or remove listings, keys, or comments. We aim to respond to good-faith
-              reports promptly.
+              reports promptly. Impersonation reports help us document third-party misuse of the KeyAway mark for
+              enforcement.
             </p>
           </section>
 
           <section>
-            <EnumeratedSectionHeading index={4}>Related</EnumeratedSectionHeading>
-            <Link href="/verification-policy" className="text-[#66d9ff] underline hover:text-white">
-              Verification Policy
-            </Link>
+            <EnumeratedSectionHeading index={5}>Related</EnumeratedSectionHeading>
+            <ul className="list-inside list-disc space-y-2 leading-relaxed">
+              <li>
+                <Link href="/verification-policy" className="text-[#66d9ff] underline hover:text-white">
+                  Verification Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms" className="text-[#66d9ff] underline hover:text-white">
+                  Terms of Service (trademark section)
+                </Link>
+              </li>
+            </ul>
           </section>
         </div>
       </div>
