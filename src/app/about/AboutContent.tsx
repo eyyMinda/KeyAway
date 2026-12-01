@@ -71,6 +71,13 @@ export default function AboutContent() {
                 <strong className="text-white">No piracy</strong> — we do not list cracks, stolen keys, or gray-market
                 resellers
               </li>
+              <li>
+                <strong className="text-white">Official site only</strong> — KeyAway™ is operated solely at{" "}
+                <a href="https://www.keyaway.app" className="text-[#66d9ff] underline hover:text-white">
+                  keyaway.app
+                </a>
+                ; other domains using the KeyAway name are not us unless we say so in writing
+              </li>
             </ul>
           </section>
 
@@ -78,7 +85,7 @@ export default function AboutContent() {
             <EnumeratedSectionHeading index={3}>Contact</EnumeratedSectionHeading>
             <div className="space-y-4 leading-relaxed">
               <p>
-                <strong className="text-white">{storeTitle}</strong> —{" "}
+                <strong className="text-white">{storeTitle}™</strong> —{" "}
                 <a href={storeWebsiteHref} className="text-[#66d9ff] underline hover:text-white">
                   {storeDomain}
                 </a>
@@ -136,6 +143,11 @@ export default function AboutContent() {
               <li>
                 <Link href="/privacy" className="text-[#66d9ff] underline hover:text-white">
                   Privacy
+                </Link>
+              </li>
+              <li>
+                <Link href="/dmca" className="text-[#66d9ff] underline hover:text-white">
+                  Report content / impersonation
                 </Link>
               </li>
             </ul>

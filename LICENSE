@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025 KeyAway (https://keyaway.app)
+Copyright (c) 2025 Mindaugas Straksys / KeyAway (https://keyaway.app)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -22,6 +22,25 @@ SOFTWARE.
 
 ---
 
-This license applies to the software and source code only. The KeyAway name,
-logo, and brand identity are not licensed hereunder. Use of the KeyAway
-branding without permission is not permitted.
+## Trademark notice (not part of the MIT grant)
+
+This license applies to the software and source code only.
+
+**No trademark license is granted.** The KeyAway name, logo, wordmark, and brand
+identity are trademarks of Mindaugas Straksys, trading as KeyAway
+(https://www.keyaway.app). They are not licensed under the MIT License above.
+
+If you fork, modify, publish, or deploy the Software, you must **rebrand** any
+public-facing product, site, or documentation so that it does not:
+
+- use the name KeyAway / Keyaway as the product or site name;
+- use KeyAway logos or branding that identify the official KeyAway service;
+- use a domain, subdomain, or URL that is confusingly similar to keyaway.app
+  in connection with a competing software giveaway or license-key hub; or
+- imply affiliation with, endorsement by, or operation of the official
+  KeyAway service at keyaway.app.
+
+Keeping the MIT copyright and permission notice is required. Keeping the
+KeyAway brand is not permitted without prior written permission.
+
+See TRADEMARK.md for the full brand policy.

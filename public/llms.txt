@@ -4,7 +4,10 @@
 
 ## Contact / operator
 
-- **Operator:** eyyMinda
+- **Owner:** Mindaugas Straksys, trading as KeyAway
+- **Operator handle / GitHub:** eyyMinda
+- **Official site only:** [https://www.keyaway.app](https://www.keyaway.app) — other domains using the KeyAway name are not affiliated unless stated by us in writing.
+- **Trademark:** KeyAway™ — mark not licensed under MIT; see [TRADEMARK.md](https://github.com/eyyMinda/KeyAway/blob/main/TRADEMARK.md). Report impersonation to [support@keyaway.app](mailto:support@keyaway.app) (subject: Impersonation / trademark — KeyAway) or [/dmca](https://www.keyaway.app/dmca).
 - **Support email:** Configured in Sanity **Store Details → Support email**; if unset, the site falls back to [support@keyaway.app](mailto:support@keyaway.app).
 
 ## What visitors can do
@@ -74,3 +77,5 @@ Base path: `https://www.keyaway.app/api/v1/`
 ## Repository
 
 Open-source codebase: https://github.com/eyyMinda/KeyAway
+
+MIT covers source code only. Forks that deploy publicly must rebrand; they may not use the KeyAway name, logo, or a confusingly similar domain for a competing giveaway hub. Brand policy: https://github.com/eyyMinda/KeyAway/blob/main/TRADEMARK.md

@@ -22,13 +22,15 @@ export default function TermsContent() {
             <h1 className="section-title mb-4">
               Terms of <span className="text-gradient-pro">Service</span>
             </h1>
-            <p className="mb-3 text-base text-[#8f98a0]">Last updated: October 18, 2026</p>
+            <p className="mb-3 text-base text-[#8f98a0]">Last updated: December 1, 2026</p>
             <p className="mx-auto max-w-3xl text-[#c6d4df]">
               {storeTitle} is the service operated at{" "}
               <a href={storeWebsiteHref} className="text-[#66d9ff] underline hover:text-white">
                 {storeDomain}
               </a>
-              . These terms govern your use of our platform for sharing publicly available giveaway CD keys.
+              . These terms govern your use of our platform for sharing publicly available giveaway CD keys. The
+              official site is only keyaway.app; other domains using the KeyAway name are not affiliated unless we say
+              so in writing.
             </p>
           </div>
         </div>
@@ -179,6 +181,40 @@ export default function TermsContent() {
 
           <section>
             <EnumeratedSectionHeading index={8}>
+              Trademark, brand, and <span className="text-gradient-pro">official site</span>
+            </EnumeratedSectionHeading>
+            <div className="space-y-4">
+              <p className="leading-relaxed text-[#c6d4df]">
+                <strong className="text-white">KeyAway™</strong> is a trademark of{" "}
+                <strong className="text-white">Mindaugas Straksys</strong>, trading as KeyAway, who operates keyaway.app.
+                Unauthorized use of the KeyAway name, logo, or branding—especially for a competing software giveaway or
+                license-key directory—is prohibited.
+              </p>
+              <p className="leading-relaxed text-[#c6d4df]">
+                The open-source codebase may be available under the MIT License. That license covers{" "}
+                <strong className="text-white">source code only</strong>. It does{" "}
+                <strong className="text-white">not</strong> grant rights to the KeyAway mark. Public deployments of forks
+                must be <strong className="text-white">rebranded</strong> (no KeyAway product name, logo, or confusing
+                domain).
+              </p>
+              <p className="leading-relaxed text-[#c6d4df]">
+                To report impersonation or unauthorized use of the mark,{" "}
+                <ContactModalTrigger
+                  tab="contact"
+                  className="inline cursor-pointer text-[#66d9ff] underline hover:text-white">
+                  contact us
+                </ContactModalTrigger>{" "}
+                or use the{" "}
+                <a href="/dmca" className="text-[#66d9ff] underline hover:text-white">
+                  report content
+                </a>{" "}
+                page.
+              </p>
+            </div>
+          </section>
+
+          <section>
+            <EnumeratedSectionHeading index={9}>
               Contact &amp; <span className="text-gradient-pro">Questions</span>
             </EnumeratedSectionHeading>
             <p className="leading-relaxed text-[#c6d4df]">

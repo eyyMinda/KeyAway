@@ -1,8 +1,10 @@
 # Terms of Service
 
-**Last updated: October 18, 2026**
+**Last updated: December 1, 2026**
 
 KeyAway is the service operated at [keyaway.app](https://www.keyaway.app). These terms govern your use of our platform for sharing publicly available giveaway CD keys.
+
+The official KeyAway website is **only** [https://www.keyaway.app](https://www.keyaway.app) (and [https://keyaway.app](https://keyaway.app)). Other domains or sites using the KeyAway name are not affiliated with us unless we say so in writing.
 
 ---
 
@@ -71,6 +73,16 @@ KeyAway is provided "as is." We are not responsible for invalid, expired, or mis
 
 ---
 
-## 8. Contact & Questions
+## 8. Trademark, brand, and official site
+
+**KeyAway™** is a trademark of **Mindaugas Straksys**, trading as KeyAway, who operates keyaway.app. Unauthorized use of the KeyAway name, logo, or branding—especially for a competing software giveaway or license-key directory—is prohibited.
+
+The open-source codebase may be available under the MIT License. That license covers **source code only**. It does **not** grant rights to the KeyAway mark. Public deployments of forks must be **rebranded** (no KeyAway product name, logo, or confusing domain). See [TRADEMARK.md](../TRADEMARK.md).
+
+To report impersonation or unauthorized use of the mark, email [support@keyaway.app](mailto:support@keyaway.app) or use the [report content](https://www.keyaway.app/dmca) page.
+
+---
+
+## 9. Contact & Questions
 
 If you have any questions about these Terms of Service or need to report an issue, please contact us via the website.

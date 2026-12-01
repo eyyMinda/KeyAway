@@ -263,9 +263,12 @@ npm run dev
 - [Key status updates](docs/EXPIRED_KEYS_SYSTEM.md): expiry and new → active
 - [Visitors, tiers and spammers](docs/visitor-tags.md) and [visitor-tier content](docs/tag-based-content.md)
 - [Terms of Service](docs/TERMS_OF_SERVICE.md) · [Privacy Policy](docs/PRIVACY_POLICY.md)
+- [Trademark & brand](TRADEMARK.md)
 
 ---
 
 ## License
 
-MIT. See [LICENSE](LICENSE). KeyAway (keyaway.app) retains all rights to the KeyAway name and branding.
+MIT. See [LICENSE](LICENSE).
+
+**Trademark:** KeyAway™ is owned by **Mindaugas Straksys**, trading as KeyAway (**[keyaway.app](https://www.keyaway.app)** — the only official KeyAway site). Operator handle: eyyMinda. The MIT License does **not** grant trademark rights. Public forks must **rebrand**. Full policy: [TRADEMARK.md](TRADEMARK.md). Report impersonation: [support@keyaway.app](mailto:support@keyaway.app) or [/dmca](https://www.keyaway.app/dmca).
